@@ -1,0 +1,6 @@
+{
+  "name": "Mythic Staff",
+  "description": "Mythic Staff Chronicles — Landscape 3D martial-arts action RPG set in mist-shrouded ancient mountain temple ruins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
